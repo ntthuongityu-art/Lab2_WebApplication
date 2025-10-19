@@ -1,0 +1,57 @@
+:root{
+  --page-w: 980px;
+  --ink:#222;
+  --muted:#5a626d;
+  --line:#bfb8a3;       /* viền xám mảnh */
+  --gold:#d4ad57;       /* vàng đậm cho rule */
+  --note-bg:#f2e3c5;    /* nền vàng nhạt khối Lecture notes */
+}
+
+*{box-sizing:border-box}
+body{margin:0; font-family:Verdana, Geneva, Tahoma, sans-serif; color:var(--ink); background:#fff}
+a{color:#5b6a8a}
+
+/* Khung trang: viền mảnh bao quanh toàn bộ như mẫu */
+.page{
+  width:var(--page-w);
+  margin:18px auto;
+  border:2px solid #a89c83;
+  padding:12px;
+  background:#fff;
+}
+
+/* Header: logo + tiêu đề + tagline */
+.header{ display:flex; align-items:center; gap:14px; }
+.logo{ width:72px; height:72px; object-fit:cover; }
+.titles h1{ margin:0; font-size:36px; color:#d79b29; text-shadow:1px 1px 0 #333; }
+.tagline{ margin:4px 0 0; font-style:italic; color:#2c2c2c }
+
+/* Dải vàng ngang */
+.rule{ height:6px; background:var(--gold); margin:10px 0; border-top:1px solid #987b2e; border-bottom:1px solid #987b2e; }
+
+/* 2 cột bằng Flexbox */
+.layout{ display:flex; gap:20px; }
+
+/* Content trái (rộng hơn) */
+.content{ flex: 1 1 62%; }
+.content h2{ margin:0 0 10px; font-size:28px; }
+.content ul{ margin:0 0 18px; padding-left:22px; }
+.content p{ margin:0 0 12px; color:var(--muted); line-height:1.5; }
+
+/* Sidebar phải – hộp vàng nhạt có padding + viền mảnh */
+.notes{
+  flex:0 0 34%;
+  background:var(--note-bg);
+  border:1px solid var(--line);
+  padding:16px;
+}
+.notes h3{ margin:0 0 10px; font-size:22px; }
+.notes h4{ margin:14px 0 8px; color:#8a3d3d; }
+
+/* Footer: viền mảnh trên, canh phải text nhỏ */
+.footer{
+  border-top:2px solid var(--gold);
+  margin-top:12px;
+  padding-top:10px;
+  text-align:right;
+}

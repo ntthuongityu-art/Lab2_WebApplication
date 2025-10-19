@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <!-- Replace the src with your actual logo path -->
+      
+      <h1>Survey</h1>
+      <p>If you have a moment, we'd appreciate it if you would fill out this survey.</p>
+    </header>
+
+    <form action="#" method="post">
+      <fieldset class="group">
+        <legend>Your information:</legend>
+
+        <div class="field">
+          <label for="firstName">First Name</label>
+          <input id="firstName" name="firstName" type="text" autocomplete="given-name" required>
+        </div>
+
+        <div class="field">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" type="text" autocomplete="family-name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of Birth</label>
+          <input id="dob" name="dob" type="date" required>
+        </div>
+      </fieldset>
+
+      <fieldset class="group">
+        <legend>How did you hear about us?</legend>
+        <label class="inline">
+          <input type="radio" name="referrer" value="search" required> Search engine
+        </label>
+        <label class="inline">
+          <input type="radio" name="referrer" value="word-of-mouth"> Word of mouth
+        </label>
+        <label class="inline">
+          <input type="radio" name="referrer" value="social"> Social Media
+        </label>
+        <label class="inline">
+          <input type="radio" name="referrer" value="other"> Other
+        </label>
+      </fieldset>
+
+      <fieldset class="group">
+        <legend>Would you like to receive announcements about new CDs and special offers?</legend>
+        <label class="block">
+          <input type="checkbox" name="announce_like" value="yes-like">
+          YES, I'd like that.
+        </label>
+        <label class="block">
+          <input type="checkbox" name="announce_email" value="email-please">
+          YES, please send me email announcements.
+        </label>
+
+        <div class="field">
+          <label for="contact">Please contact me by:</label>
+          <select id="contact" name="contact" required>
+            <option value="email-or-postal">Email or postal mail</option>
+            <option value="email-only">Email only</option>
+            <option value="postal-only">Postal mail only</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,64 @@
+
+:root{
+  --stage-bg: #e7c486;      /* nền vàng cát bên ngoài */
+  --frame-w: 980px;         /* bề rộng khung trắng (cố định) */
+  --line: #d5c78c;          /* màu đường kẻ mảnh */
+  --ink: #222;
+  --left-w: 200px;          /* Sidebar A */
+  --right-w: 200px;         /* Sidebar B */
+  --center-w: 540px;        /* Main content (tổng ≈ 940 + padding -> vừa frame) */
+  --vpad: 12px;             /* padding dọc cho header/footer */
+  --hpad: 16px;             /* padding ngang chung */
+}
+
+*{box-sizing:border-box}
+body{margin:0; font-family: system-ui, Segoe UI, Roboto, Helvetica, Arial; color:var(--ink)}
+
+/* Nền ngoài */
+.stage{
+  min-height: 100vh;
+  background: var(--stage-bg);
+  display: grid;
+  place-items: start center;
+  padding: 20px 0;
+}
+
+/* Khung trắng bên trong */
+.frame{
+  width: var(--frame-w);
+  background: #fff;
+  border: 3px solid #bfa76d;     /* đường viền đậm của khung như mẫu */
+}
+
+/* Thanh header/footer đơn giản, không bo góc, không đổ bóng */
+.bar{
+  padding: var(--vpad) var(--hpad);
+  border-bottom: 3px solid var(--line);
+}
+.footer{
+  border-top: 1px solid var(--line);
+  border-bottom: 3px solid #bfa76d
+}
+
+/* Vùng 3 cột – Flexbox */
+.columns{
+  display: flex;
+  align-items: stretch;
+  border-bottom: 3px solid var(--line);    
+}
+
+/* Mỗi cột có chiều rộng CỐ ĐỊNH và đường kẻ mảnh giống ảnh */
+.col{
+  padding: 12px var(--hpad) 24px;
+  min-height: 360px;                         /* cho giống tỷ lệ hình */
+}
+.left { width: var(--left-w);  border-right: 1px solid var(--line); }
+.center{ width: var(--center-w); border-right: 1px solid var(--line); }
+.right{ width: var(--right-w); }
+
+h3{ margin: 0 0 10px; font-size: 16px; }
+ul{ margin: 0; padding-left: 18px; }
+li{ margin: 6px 0; }
+p{ margin: 0 0 10px; line-height: 1.5; }
+
+
